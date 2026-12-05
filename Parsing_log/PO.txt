@@ -1,0 +1,2 @@
+sudo apt install auditd
+sudo systemctl enable --now auditd
